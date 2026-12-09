@@ -1,0 +1,8 @@
+{
+  "id": "ai_department",
+  "name": "AI Department 本地 LLM 寫書模組 DLC",
+  "version": "0.1.0",
+  "description": "Skill First 原則：日常零 AI；當市民累積足夠 GTA 街頭記憶與靈感時，調用本地 Ollama / LM Studio（或選用 Grok API）真正寫出短篇小說與章節。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

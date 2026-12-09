@@ -1,0 +1,8 @@
+{
+  "id": "citizen_identity",
+  "name": "香港身份證、隱藏天賦與人物關係圖 DLC",
+  "version": "0.1.0",
+  "description": "依 AGENT IDENTITY / TALENT / RELATIONSHIP 規格：公開香港身份證（警察查身份證可讀）＋市民不可見的隱藏天賦數值與父母／老師／同事／朋友關係圖。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

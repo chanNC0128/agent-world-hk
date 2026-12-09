@@ -1,0 +1,13 @@
+{
+  "event_chance_per_tick": 0.1,
+  "spots": [
+    {
+      "id": "spot_demo_1",
+      "name": "示例香港據點 (中環海濱)",
+      "location_id": "central",
+      "lng": 114.1605,
+      "lat": 22.2852,
+      "note": "請在 defs/config.json 用純資料擴充更多真實香港地點或規則！"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "transport_sim",
+  "name": "Transport Fever / Bus & Train 運輸模擬 DLC",
+  "version": "0.1.0",
+  "description": "參考狂熱運輸、Bus Simulator 與 Train Simulator：港島線地鐵、城巴與電車班次、載客量、站點候車與營運盈虧。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

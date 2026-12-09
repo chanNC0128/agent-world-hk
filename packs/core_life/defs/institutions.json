@@ -1,0 +1,32 @@
+[
+  {
+    "id": "inst_hku_class",
+    "name": "香港大學晨課",
+    "role": "student",
+    "location_id": "hku",
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "start": "08:30",
+    "end": "12:30",
+    "action": "study"
+  },
+  {
+    "id": "inst_central_office",
+    "name": "中環／科技園辦公時段",
+    "role": "worker",
+    "location_id": "central",
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "start": "09:00",
+    "end": "18:00",
+    "action": "work"
+  },
+  {
+    "id": "inst_wanchai_studio",
+    "name": "灣仔創意工作室",
+    "role": "creator",
+    "location_id": "wanchai",
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "start": "10:00",
+    "end": "17:00",
+    "action": "write"
+  }
+]

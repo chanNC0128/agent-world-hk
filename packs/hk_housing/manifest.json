@@ -1,0 +1,8 @@
+{
+  "id": "hk_housing",
+  "name": "香港住屋與樓市 (HK Housing & CCL)",
+  "version": "0.1.0",
+  "description": "真實香港五大住屋階層（公屋／居屋／私人屋苑／簡樸房劏房／半山豪宅）、中原城市領先指數 CCL、公屋輪候與租金壓力。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "natural_creation",
+  "name": "市民自然創作與作品觀測站 (Natural Creation)",
+  "version": "0.1.0",
+  "description": "純自然湧現創作系統：市民從真實香港生活經歷、住屋壓力、文化地標、人際關係與城市事件中自發萌芽、醞釀、動筆並產出第一份自然作品，完整記錄創作溯源與市民讀後感。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "mirofish_oracle",
+  "name": "MiroFish 群體推演事件引擎 DLC",
+  "version": "0.1.0",
+  "description": "參考 666ghj/MiroFish：輸入種子新聞／政策／題材 → 建立實體關係圖與多方群體輿論推演 → 生成帶概率的未來事件池，並按概率自動投入城市與寫書靈感！",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

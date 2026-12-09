@@ -1,0 +1,8 @@
+{
+  "id": "economy_basic",
+  "name": "Agent Coin (AC) 基礎經濟系統",
+  "version": "0.1.0",
+  "description": "示範用 DLC：不改核心一行程式，只透過 EventBus 與 agent.ext 掛載 AC 錢包、工作薪資、飲食消費與出版版稅。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

@@ -1,0 +1,9 @@
+{
+  "currency": "AC",
+  "exchange_rate_hkd": 1000,
+  "initial_balance": 5000,
+  "work_wage": 320,
+  "study_stipend": 80,
+  "meal_cost": 120,
+  "book_royalty_per_sale": 15
+}

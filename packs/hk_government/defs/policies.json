@@ -1,0 +1,44 @@
+{
+  "policies": [
+    {
+      "id": "transit_subsidy_boost",
+      "title": "公共交通費用補貼計劃（八達通回贈）",
+      "bureau": "運輸及物流局",
+      "description": "市民乘搭港鐵、過海巴、叮叮及天星小輪累計車費達標時，自動領取八達通交通補貼。",
+      "enabled": true,
+      "effect_summary": "減輕通勤成本，市民定期領取八達通補貼"
+    },
+    {
+      "id": "arts_grant",
+      "title": "藝發局「本土新苗創作資助計劃」",
+      "bureau": "文化體育及旅遊局",
+      "description": "資助香港市民與獨立創作者進行都市文學、電影、音樂及視覺藝術創作。",
+      "enabled": false,
+      "effect_summary": "加快市民自然創作孵化進度與靈感回流"
+    },
+    {
+      "id": "bhu_subsidy",
+      "title": "簡樸房過渡搬遷與租金津貼",
+      "bureau": "房屋局",
+      "description": "支援旺角與灣仔舊區簡樸房／劏房住戶改善居住環境，減輕租金壓力。",
+      "enabled": false,
+      "effect_summary": "簡樸房住戶居住壓力下降、租金減免 18%"
+    },
+    {
+      "id": "night_vibes",
+      "title": "「香港夜繽紛」維港文化市集",
+      "bureau": "財政司司長辦公室",
+      "description": "延長西九海濱、灣仔海濱及廟街夜間文化市集與 Busking 活動。",
+      "enabled": false,
+      "effect_summary": "夜間文化地標到訪率上升，激發都市創作題材"
+    },
+    {
+      "id": "consumption_voucher",
+      "title": "電子消費券計劃（HK$500 八達通派發）",
+      "bureau": "財經事務及庫務局",
+      "description": "透過八達通即時向每位香港市民派發消費券，帶動茶餐廳及本地市道。",
+      "enabled": false,
+      "effect_summary": "全港市民八達通即時入帳 +HK$500，提振消費與民情"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+name: Agent World CI (Tests & DLC Audit)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate every Drop-in DLC pack
+        run: python tools/dlc_cli.py validate
+
+      - name: Run full pytest suite
+        run: pytest -v

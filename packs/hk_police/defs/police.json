@@ -1,0 +1,17 @@
+{
+  "stations": [
+    {"id": "POL-CEN", "name": "中區警署", "node_id": "cen"},
+    {"id": "POL-WC", "name": "灣仔警署", "node_id": "wc"},
+    {"id": "POL-NP", "name": "北角警署", "node_id": "np"},
+    {"id": "POL-WEST", "name": "西區警署", "node_id": "syp"}
+  ],
+  "units": [
+    {"id": "EU-HKI-1", "callsign": "衝鋒隊 EU-1", "kind": "patrol_car", "home_node": "cen", "patrol": ["sw", "cen", "adm", "mid"]},
+    {"id": "EU-HKI-2", "callsign": "灣仔巡邏車 W-2", "kind": "patrol_car", "home_node": "wc", "patrol": ["adm", "wc", "wc_n", "cwb"]},
+    {"id": "TRAF-1", "callsign": "港島交通警 T-1", "kind": "traffic_police", "home_node": "cwb", "patrol": ["cen", "adm", "wc_n", "cwb", "vp", "fh"]},
+    {"id": "TRAF-2", "callsign": "東區交通警 T-2", "kind": "traffic_police", "home_node": "np", "patrol": ["vp", "fh", "np", "qb"]},
+    {"id": "BEAT-1", "callsign": "西區軍裝巡警 B-1", "kind": "foot_patrol", "home_node": "syp", "patrol": ["kt", "hku", "syp", "sw"]},
+    {"id": "BEAT-2", "callsign": "中環軍裝巡警 B-2", "kind": "foot_patrol", "home_node": "cen", "patrol": ["cen", "adm", "wc"]},
+    {"id": "EU-KW-1", "callsign": "西九龍衝鋒隊 EU-KW", "kind": "patrol_car", "home_node": "tst", "patrol": ["tst", "hh", "jor", "ymt", "mk"]}
+  ]
+}

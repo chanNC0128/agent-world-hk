@@ -1,0 +1,8 @@
+{
+  "id": "hk_emergency",
+  "name": "香港消防處與醫管局緊急救援 DLC (HKFSD & HA)",
+  "version": "0.1.0",
+  "description": "瑪麗醫院、律敦治醫院、伊利沙伯醫院與中區／上環／尖沙咀消防局，救護車與消防車沿真實街道出勤救援。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

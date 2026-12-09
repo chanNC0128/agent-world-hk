@@ -1,0 +1,38 @@
+[
+  {
+    "id": "LAW-JAYWALK",
+    "ordinance": "香港《道路交通(交通管制)規例》Cap. 374G",
+    "title": "行人胡亂過馬路 / 不遵守交通燈",
+    "trigger_topic": "traffic.jaywalk",
+    "fine_ac": 2000,
+    "demerit_points": 0,
+    "enabled": true
+  },
+  {
+    "id": "LAW-REDLIGHT",
+    "ordinance": "香港《道路交通條例》Cap. 374（衝紅燈）",
+    "title": "車輛不遵守交通燈號（衝紅燈）",
+    "trigger_topic": "traffic.red_light",
+    "fine_ac": 600,
+    "demerit_points": 5,
+    "enabled": true
+  },
+  {
+    "id": "LAW-SPEEDING",
+    "ordinance": "香港《道路交通條例》Cap. 374（超速駕駛）",
+    "title": "車輛超越市區 50 km/h 速限",
+    "trigger_topic": "traffic.speeding",
+    "fine_ac": 450,
+    "demerit_points": 3,
+    "enabled": true
+  },
+  {
+    "id": "LAW-DISORDER",
+    "ordinance": "香港《公安條例》Cap. 245（公眾地方擾亂秩序）",
+    "title": "街頭爭執或擾亂公眾秩序",
+    "trigger_topic": "gta.incident:street_argument",
+    "fine_ac": 1500,
+    "demerit_points": 0,
+    "enabled": true
+  }
+]

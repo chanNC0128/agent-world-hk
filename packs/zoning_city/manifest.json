@@ -1,0 +1,8 @@
+{
+  "id": "zoning_city",
+  "name": "Cities: Skylines 城市規劃與道路 DLC",
+  "version": "0.1.0",
+  "description": "提供 R/C/I 需求條、分區規劃、玩家自建道路、市庫稅收與城市幸福度指標。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

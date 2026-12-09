@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Runtime simulation saves & generated works (never commit local saves)
+data/world_save.json
+data/world_save.json.tmp
+data/works/
+data/books/
+data/exports/
+data/custom_map.geojson
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

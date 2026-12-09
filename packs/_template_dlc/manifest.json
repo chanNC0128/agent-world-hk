@@ -1,0 +1,9 @@
+{
+  "id": "my_sample_dlc",
+  "name": "範例 DLC 名稱 (Sample DLC)",
+  "version": "0.1.0",
+  "author": "Your Name",
+  "description": "一句話說明這個 DLC 為香港模擬城市增加了什麼真實系統。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

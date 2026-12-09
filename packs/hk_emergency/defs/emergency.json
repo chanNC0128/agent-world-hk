@@ -1,0 +1,19 @@
+{
+  "hospitals": [
+    {"id": "HA-QMH", "name": "瑪麗醫院 (24h 急症室)", "node_id": "hku", "lng": 114.1319, "lat": 22.2718},
+    {"id": "HA-RH", "name": "律敦治醫院 (灣仔急症)", "node_id": "wc", "lng": 114.1740, "lat": 22.2764},
+    {"id": "HA-QEH", "name": "伊利沙伯醫院 (九龍急症)", "node_id": "jor", "lng": 114.1753, "lat": 22.3091}
+  ],
+  "fire_stations": [
+    {"id": "FSD-CEN", "name": "中區消防局", "node_id": "adm", "lng": 114.1627, "lat": 22.2786},
+    {"id": "FSD-SW", "name": "上環消防局", "node_id": "sw", "lng": 114.1481, "lat": 22.2884},
+    {"id": "FSD-TST", "name": "尖沙咀消防局", "node_id": "tst", "lng": 114.1747, "lat": 22.3005}
+  ],
+  "units": [
+    {"id": "AMB-A1", "callsign": "救護車 A301 (律敦治)", "kind": "ambulance", "home_node": "wc", "patrol": ["cen", "adm", "wc", "cwb"]},
+    {"id": "AMB-A2", "callsign": "救護車 A108 (瑪麗)", "kind": "ambulance", "home_node": "hku", "patrol": ["kt", "hku", "syp", "sw"]},
+    {"id": "AMB-A3", "callsign": "救護車 A412 (伊利沙伯)", "kind": "ambulance", "home_node": "jor", "patrol": ["tst", "jor", "ymt", "mk"]},
+    {"id": "FSD-F1", "callsign": "消防車 F11 (中區)", "kind": "fire_truck", "home_node": "adm", "patrol": ["sw", "cen", "adm", "wc", "cwb"]},
+    {"id": "FSD-F2", "callsign": "消防車 F28 (尖沙咀)", "kind": "fire_truck", "home_node": "tst", "patrol": ["tst", "hh", "jor", "ymt", "mk"]}
+  ]
+}

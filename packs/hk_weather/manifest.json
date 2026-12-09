@@ -1,0 +1,8 @@
+{
+  "id": "hk_weather",
+  "name": "香港天文台天氣與風球信號 DLC (HKO Weather)",
+  "version": "0.1.0",
+  "description": "真實香港天文台系統：晴朗、驟雨、黃／紅／黑雨、三號強風與八號烈風（T8）。掛八號波時巴士與電車停駛、市民趕回家避風！",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "core_life",
+  "name": "Core Life & Hong Kong Starter City",
+  "version": "0.1.0",
+  "description": "基礎市民生活、香港島地政總署地圖分區、社交交友與寫作出版（零 AI 規則驅動）。",
+  "enabled_by_default": true,
+  "depends_on": []
+}

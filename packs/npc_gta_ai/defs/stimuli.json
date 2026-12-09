@@ -1,0 +1,57 @@
+[
+  {
+    "id": "street_busker",
+    "title": "街頭獨立樂隊快閃演出",
+    "category": "culture",
+    "intensity": 0.72,
+    "reactions": {
+      "cheer": "這首廣東歌改編得太有感覺了！我要記下來。",
+      "gawk": "停下腳步拿手機拍一段，維港夜景配音樂絕了。",
+      "complain": "人行道都被圍住了，我還要趕地鐵呢…"
+    }
+  },
+  {
+    "id": "sudden_rainstorm",
+    "title": "黑色暴雨突襲港島",
+    "category": "weather",
+    "intensity": 0.85,
+    "reactions": {
+      "flee": "慘了沒帶傘！快跑進商場避雨！",
+      "help": "前面那位長者傘吹翻了，我過去扶一下！",
+      "complain": "這天氣說變就變，鞋子全濕了。"
+    }
+  },
+  {
+    "id": "traffic_jam",
+    "title": "干諾道中突發大塞車",
+    "category": "traffic",
+    "intensity": 0.68,
+    "reactions": {
+      "complain": "101 號巴士塞在路口二十分鐘了，早知道搭港島線！",
+      "gawk": "前面好像有兩輛車剮蹭，司機正在吵架。",
+      "flee": "算了，直接步行去下一個地鐵站比較快。"
+    }
+  },
+  {
+    "id": "film_crew",
+    "title": "港產警匪片街頭實景拍攝",
+    "category": "media",
+    "intensity": 0.78,
+    "reactions": {
+      "gawk": "哇！那不是知名導演嗎？現場燈光架得好專業！",
+      "cheer": "這場景簡直就是電影靈感來源，太酷了！",
+      "complain": "封路拍戲又要繞遠路了。"
+    }
+  },
+  {
+    "id": "street_argument",
+    "title": "咖啡店門口爆發激烈爭執",
+    "category": "social",
+    "intensity": 0.75,
+    "reactions": {
+      "help": "冷靜點兩位，有話好好說別動手。",
+      "gawk": "這對話戲劇張力好強，像極了小說情節…",
+      "flee": "氣氛不對勁，我還是快步離開吧。"
+    }
+  }
+]

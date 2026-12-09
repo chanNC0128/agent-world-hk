@@ -1,0 +1,29 @@
+[
+  {
+    "seed": "政府建議調整過海隧道費與中環咪錶收費",
+    "stakeholders": ["紅的／黑的司機", "中環上班族", "商會代表", "環保團體", "運輸署"],
+    "predicted_events": [
+      {"title": "的士業界於金鐘發起慢駛請願", "category": "traffic", "probability": 0.62, "location_id": "admiralty", "impact": "金鐘一帶車流放緩，上班族改搭港鐵港島線"},
+      {"title": "網約黑的訂單需求暴增 35%", "category": "economy", "probability": 0.74, "location_id": "central", "impact": "中環商業區網約車熱度飆升"},
+      {"title": "中環茶餐廳市民熱議交通成本", "category": "social", "probability": 0.85, "location_id": "central", "impact": "引發市民寫實都市小說創作靈感"}
+    ]
+  },
+  {
+    "seed": "維多利亞公園舉辦亞洲獨立電影與AI創作節",
+    "stakeholders": ["青年作家", "電影導演", "銅鑼灣商戶", "港大學生", "遊客"],
+    "predicted_events": [
+      {"title": "灣仔至維園湧現街頭快閃試鏡與演出", "category": "culture", "probability": 0.82, "location_id": "victoria_park", "impact": "創作者靈感值大幅提升，出版熱潮湧現"},
+      {"title": "銅鑼灣書店舉辦市民新書簽名會", "category": "media", "probability": 0.68, "location_id": "wanchai", "impact": "本地出版書籍銷量翻倍"},
+      {"title": "高士威道人潮擠爆引發短暫交通管制", "category": "traffic", "probability": 0.54, "location_id": "victoria_park", "impact": "警務處加派軍裝警維持現場秩序"}
+    ]
+  },
+  {
+    "seed": "中環科技新創宣布推出香港首套城市AI助理",
+    "stakeholders": ["鰂魚涌工程師", "金融分析師", "傳統出版商", "大學教授", "市民消費者"],
+    "predicted_events": [
+      {"title": "鰂魚涌科技園爆發工程師跳槽潮", "category": "economy", "probability": 0.71, "location_id": "quarry_bay", "impact": "科技區薪資上揚、商業需求攀升"},
+      {"title": "香港大學舉辦『AI 與人類創造力』公開辯論", "category": "culture", "probability": 0.77, "location_id": "hku", "impact": "學生與作家激烈討論，產生大量寫書題材"},
+      {"title": "街頭出現反過度自動化和平標語", "category": "social", "probability": 0.36, "location_id": "central", "impact": "引發全城熱話與媒體報導"}
+    ]
+  }
+]

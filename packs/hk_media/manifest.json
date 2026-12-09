@@ -1,0 +1,8 @@
+{
+  "id": "hk_media",
+  "name": "《香江日報》與市民熱話討論區 DLC (HK Media)",
+  "version": "0.1.0",
+  "description": "即時把 MiroFish 大事件、八號風球、警務執法、消防救援、港股恒指與市民新書編成香港報章頭條與市民討論區熱帖。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

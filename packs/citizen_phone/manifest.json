@@ -1,0 +1,8 @@
+{
+  "id": "citizen_phone",
+  "name": "市民智能手機 DLC (Citizen Smartphone)",
+  "version": "0.1.0",
+  "description": "為每位市民配備簡易智能手機：內建時鐘、日曆行程、聯絡人通訊 App 與 Call 網約黑的 App。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

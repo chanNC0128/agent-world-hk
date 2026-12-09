@@ -1,0 +1,8 @@
+{
+  "id": "hk_police",
+  "name": "香港警務處巡邏與執法 DLC (HK Police)",
+  "version": "0.1.0",
+  "description": "中區、灣仔、北角、西區警署派出巡邏警車與交通警沿港島道路巡邏，即時出勤處理違例、開立定額罰單並維持治安。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life", "hk_law"]
+}

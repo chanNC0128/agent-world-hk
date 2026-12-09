@@ -1,0 +1,14 @@
+[
+  {"id": "central", "name": "中環商業區 (Central)", "district_type": "commercial", "color": "#2ecc71", "lng": 114.1578, "lat": 22.2819},
+  {"id": "admiralty", "name": "金鐘政府總部 (Admiralty)", "district_type": "government", "color": "#8d6e63", "lng": 114.1653, "lat": 22.2788},
+  {"id": "wanchai", "name": "灣仔傳媒與創意區 (Wan Chai)", "district_type": "entertainment", "color": "#f06292", "lng": 114.1731, "lat": 22.2775},
+  {"id": "victoria_park", "name": "維多利亞公園 (Victoria Park)", "district_type": "nature", "color": "#1b5e20", "lng": 114.1917, "lat": 22.2824},
+  {"id": "hku", "name": "香港大學教育區 (HKU)", "district_type": "education", "color": "#9c27b0", "lng": 114.1355, "lat": 22.2856},
+  {"id": "kennedy_town", "name": "堅尼地城住宅區 (Kennedy Town)", "district_type": "residential", "color": "#fbc02d", "lng": 114.1285, "lat": 22.2823},
+  {"id": "quarry_bay", "name": "鰂魚涌科技園 (Quarry Bay)", "district_type": "technology", "color": "#29b6f6", "lng": 114.2102, "lat": 22.2880},
+  {"id": "peak_luxury", "name": "半山豪宅區 (Mid-Levels)", "district_type": "luxury_residential", "color": "#fb8c00", "lng": 114.1512, "lat": 22.2804},
+  {"id": "tsim_sha_tsui", "name": "尖沙咀維港商區 (Tsim Sha Tsui)", "district_type": "commercial", "color": "#06b6d4", "lng": 114.1722, "lat": 22.2976},
+  {"id": "mong_kok", "name": "旺角鬧市區 (Mong Kok)", "district_type": "entertainment", "color": "#f43f5e", "lng": 114.1694, "lat": 22.3193},
+  {"id": "hung_hom", "name": "紅磡交通樞紐 (Hung Hom)", "district_type": "residential", "color": "#eab308", "lng": 114.1816, "lat": 22.3033},
+  {"id": "west_kowloon", "name": "西九文化區 (West Kowloon)", "district_type": "entertainment", "color": "#a855f7", "lng": 114.1610, "lat": 22.3045}
+]

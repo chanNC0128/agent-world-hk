@@ -1,0 +1,8 @@
+{
+  "id": "hk_law",
+  "name": "香港現實法例 DLC (Hong Kong Ordinances)",
+  "version": "0.1.0",
+  "description": "參考香港《道路交通條例 Cap. 374》與《定額罰款條例》：超速、衝紅燈、行人亂過馬路、公眾地方擾亂秩序。可逐條開關法例。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

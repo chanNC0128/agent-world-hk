@@ -1,0 +1,8 @@
+{
+  "id": "hk_daily_culture",
+  "name": "香港日常民生與文化地標 (HK Daily Culture)",
+  "version": "0.1.0",
+  "description": "真實香港 24 小時生活節奏（飲茶、兩餸飯、三點三、20:00 幻彩詠香江、宵夜）與 8 大真實港九文化地標（中央圖書館、M+、大館、百老匯電影中心、二樓書店等）。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

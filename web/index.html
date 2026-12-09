@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent World — 真實香港 2D 人工文明模擬器</title>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <link rel="stylesheet" href="style.css?v=20261209f" />
+</head>
+<body>
+  <div id="app">
+    <div id="map"></div>
+
+    <!-- Top-Left: Info Views (Cities: Skylines style overlay toggles + Bilingual Switcher) -->
+    <div class="info-views">
+      <div class="iv-title" data-i18n="layersTitle">👁️ 圖層檢視</div>
+      <button class="iv-btn active" data-layer="roads" data-i18n="layerRoads">🛣️ 道路</button>
+      <button class="iv-btn active" data-layer="zones" data-i18n="layerZones">🏗️ 分區</button>
+      <button class="iv-btn active" data-layer="transit" data-i18n="layerTransit">🚇 交通網</button>
+      <button class="iv-btn active" data-layer="police" data-i18n="layerPolice">🚓 警務</button>
+      <button class="iv-btn active" data-layer="landmarks" data-i18n="layerLandmarks">🏛️ 地標屋苑</button>
+      <button class="iv-btn active" data-layer="agents" data-i18n="layerAgents">👥 市民</button>
+      <span class="divider"></span>
+      <span id="hkPhaseBadge" class="phase-badge">🌅 晨運飲茶</span>
+      <span class="divider"></span>
+      <button id="btnModeHK" class="iv-btn active" data-i18n="modeHK">🇭🇰 香港地政 2D</button>
+      <button id="btnModeHKImagery" class="iv-btn" data-i18n="modeImagery">🛰️ 香港航拍圖</button>
+      <button id="btnModeOSM" class="iv-btn" data-i18n="modeOSM">🌍 OSM 街道</button>
+      <button id="btnModeCustom" class="iv-btn" data-i18n="modeCustom">📐 手繪島</button>
+      <span class="divider"></span>
+      <select id="weatherSelect" class="iv-select" title="香港天文台實時天氣與風球信號">
+        <option value="SUNNY" data-i18n="wSunny">☀️ 天晴 30°C</option>
+        <option value="SHOWER" data-i18n="wShower">🌦️ 驟雨</option>
+        <option value="BLACK_RAIN" data-i18n="wBlackRain">⛈️ 黑色暴雨</option>
+        <option value="T3" data-i18n="wT3">💨 三號風球</option>
+        <option value="T8" data-i18n="wT8">🌀 八號風球 (停巴士電車小輪)</option>
+      </select>
+      <button id="btnSyncHKO" class="iv-btn" data-i18n="syncHKO" title="從香港天文台 Open Data API 同步真實香港天氣">🌐 同步天文台</button>
+      <span class="divider"></span>
+      <button id="btnLangToggle" class="iv-btn" style="border-color:#a855f7;background:#3b0764;color:#f3e8ff;font-weight:700" data-i18n="langToggle" data-i18n-title="langToggleTitle">🌐 EN</button>
+    </div>
+
+    <!-- Top-Right: Live GTA Chatter & Notifications (Collapsible) -->
+    <aside id="feedPanel" class="feed-panel">
+      <div class="feed-header">
+        <span id="feedTitle" class="feed-title" data-i18n="feedTitle" title="點擊收起／展開城市即時動態">📡 城市即時動態</span>
+        <div style="display:flex;gap:5px;align-items:center">
+          <button id="btnExport" class="mini-btn" data-i18n="btnSnapshot" title="匯出 Markdown 快照">📄 快照</button>
+          <button id="btnToggleFeed" class="mini-btn feed-toggle-btn" title="收起／展開即時動態面板">▲ 收起</button>
+        </div>
+      </div>
+      <div id="chatterFeed" class="feed-body"></div>
+    </aside>
+
+    <!-- Citizen Smartphone Modal (Clock, Calendar, Contacts, Call Black Taxi) -->
+    <aside id="phoneModal" class="phone-device hidden">
+      <div class="phone-status-bar">
+        <span id="phoneTime">07:00</span>
+        <span class="phone-notch"></span>
+        <span>5G 🔋94%</span>
+      </div>
+      <div class="phone-owner-bar">
+        <button id="btnPhonePrev" class="mini-btn" title="Previous / 上一位市民">◀</button>
+        <select id="phoneOwnerSelect"></select>
+        <button id="btnPhoneNext" class="mini-btn" title="Next / 下一位市民">▶</button>
+        <button id="btnClosePhone" class="mini-btn">✕</button>
+      </div>
+      <div id="phoneScreen" class="phone-screen"></div>
+      <nav class="phone-nav">
+        <button class="phone-tab active" data-app="calendar">📅<span data-i18n="phoneCalendar">日曆</span></button>
+        <button class="phone-tab" data-app="contacts">💬<span data-i18n="phoneContacts">聯絡</span></button>
+        <button class="phone-tab" data-app="black_taxi">🚕<span data-i18n="phoneBlackTaxi">Call黑的</span></button>
+        <button class="phone-tab" data-app="octopus">💳<span data-i18n="phoneOctopus">八達通</span></button>
+      </nav>
+    </aside>
+
+    <!-- God-View Citizen HKID Card + Hidden Talents & SVG Relationship Graph Modal -->
+    <div id="dossierModal" class="dossier-modal hidden">
+      <div class="dossier-box">
+        <div class="drawer-header">
+          <strong id="dossierTitle" data-i18n="dossierTitle">🪪 市民香港身份證 & 隱藏上帝視角檔案</strong>
+          <div style="display:flex;gap:6px;align-items:center">
+            <select id="dossierAgentSelect"></select>
+            <button id="btnPoliceCheckId" class="action-btn" style="border-color:#3b82f6" data-i18n="policeCheckBtn">👮 警察查身份證</button>
+            <button id="btnCloseDossier" class="mini-btn">✕</button>
+          </div>
+        </div>
+        <div id="dossierBody" class="dossier-body"></div>
+      </div>
+    </div>
+
+    <!-- Natural Creative Work Full Reader & Provenance Genealogy Modal -->
+    <div id="workModal" class="dossier-modal hidden">
+      <div class="dossier-box" style="width:min(980px,96vw)">
+        <div class="drawer-header">
+          <strong id="workModalTitle" data-i18n="workModalTitleDefault">🎨 自然作品完整原稿 & 創作誕生溯源</strong>
+          <button id="btnCloseWorkModal" class="mini-btn">✕</button>
+        </div>
+        <div id="workModalBody" class="work-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Active Map Tool Banner (appears when drawing road or placing zone) -->
+    <div id="toolBanner" class="tool-banner hidden">
+      <span id="toolBannerText">在地圖上點擊操作</span>
+      <button id="btnCancelTool" class="mini-btn" data-i18n="btnCancel">✕ 取消</button>
+    </div>
+
+    <!-- Drawer above Bottom Dock (Cities: Skylines tool drawer) -->
+    <section id="toolDrawer" class="tool-drawer hidden">
+      <div class="drawer-header">
+        <strong id="drawerTitle">工具面板</strong>
+        <button id="btnCloseDrawer" class="mini-btn">✕</button>
+      </div>
+      <div id="drawerBody" class="drawer-body"></div>
+    </section>
+
+    <!-- Bottom Command Bar (Cities: Skylines signature layout) -->
+    <footer class="cs-dock">
+      <!-- Left: Time, Speed & Offline Continuation Mode -->
+      <div class="dock-section time-section">
+        <div class="speed-btns">
+          <button id="btnPause" title="Pause & Save / 暫停並存檔">⏸</button>
+          <button id="btnSpeed1" title="1x Speed / 正常速度">▶</button>
+          <button id="btnSpeed2" title="2x Speed / 快速">⏩</button>
+          <button id="btnStep10" title="+10 Ticks / 快進 10 步">+10</button>
+          <button id="btnTimePolicy" class="policy-btn" title="Toggle: Continue Offline vs Pause on Close">⏸ 關閉暫停</button>
+          <button id="btnSaveWorld" title="Save World Now / 立即存檔">💾</button>
+          <button id="btnResetWorld" title="Reset New World / 重開新局">🔄</button>
+        </div>
+        <div class="clock-readout" id="clockBox">Day 1 · Mon 07:00</div>
+      </div>
+
+      <!-- Center: Cities: Skylines Tool Buttons -->
+      <nav class="dock-section tool-buttons">
+        <button class="tool-tab" data-tab="roads">🛣️<span data-i18n="tabRoads">道路</span></button>
+        <button class="tool-tab" data-tab="zoning">🏗️<span data-i18n="tabZoning">分區規劃</span></button>
+        <button class="tool-tab" data-tab="transport">🚌<span data-i18n="tabTransport">公共交通</span></button>
+        <button class="tool-tab" data-tab="law_police">⚖️<span data-i18n="tabLawPolice">法律警務</span></button>
+        <button class="tool-tab" data-tab="hk_society">🏘️<span data-i18n="tabHKSociety">民生政經</span></button>
+        <button class="tool-tab" data-tab="hk_city">📰<span data-i18n="tabHKCity">港聞港股</span></button>
+        <button class="tool-tab" data-tab="natural_works" id="btnTabNaturalWorks">🎨<span data-i18n="tabNaturalWorks">自然作品</span></button>
+        <button class="tool-tab" data-tab="mirofish">🐟<span data-i18n="tabMirofish">MiroFish</span></button>
+        <button class="tool-tab" id="btnOpenDossier">🪪<span data-i18n="tabDossier">身份檔案</span></button>
+        <button class="tool-tab" id="btnOpenPhone">📱<span data-i18n="tabPhone">市民手機</span></button>
+        <button class="tool-tab" data-tab="ai_books">📖<span data-i18n="tabAIBooks">LLM 寫書</span></button>
+        <button class="tool-tab" data-tab="map_import">📐<span data-i18n="tabMapImport">PDF 轉圖</span></button>
+        <button class="tool-tab" data-tab="packs">🧩<span data-i18n="tabPacks">DLC 模組</span></button>
+      </nav>
+
+      <!-- Right: RCI Demand Bars + City Stats -->
+      <div class="dock-section stats-section">
+        <div class="rci-bars" title="R Residential / C Commercial / I Industrial Demand">
+          <div class="rci-col"><div class="rci-track"><div id="barR" class="rci-fill r"></div></div><span>R</span></div>
+          <div class="rci-col"><div class="rci-track"><div id="barC" class="rci-fill c"></div></div><span>C</span></div>
+          <div class="rci-col"><div class="rci-track"><div id="barI" class="rci-fill i"></div></div><span>I</span></div>
+        </div>
+        <div class="city-kpis">
+          <div><small data-i18n="kpiTreasury">市庫</small><strong id="kpiTreasury">--</strong></div>
+          <div><small data-i18n="kpiPop">市民</small><strong id="kpiPop">--</strong></div>
+          <div><small data-i18n="kpiHappy">幸福</small><strong id="kpiHappy">--</strong></div>
+          <div><small data-i18n="kpiTraffic">路況</small><strong id="kpiTraffic">--</strong></div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="i18n.js?v=20261209f"></script>
+  <script src="map_converter.js?v=20261209f"></script>
+  <script src="work_media.js?v=20261209f"></script>
+  <script src="app.js?v=20261209f"></script>
+</body>
+</html>

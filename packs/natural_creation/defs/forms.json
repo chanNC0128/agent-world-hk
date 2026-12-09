@@ -1,0 +1,77 @@
+{
+  "forms": [
+    {
+      "id": "hk_short_story",
+      "name": "香港都市短篇小說",
+      "talent_key": "writing",
+      "icon": "📖",
+      "title_templates": [
+        "《{motif}：我在{district}看見的維港燈火》",
+        "《{venue}之後，{district}仍未熄燈》",
+        "《從{estate_short}出發：{motif}紀事》"
+      ]
+    },
+    {
+      "id": "hk_essay",
+      "name": "香江散文隨筆",
+      "talent_key": "writing",
+      "icon": "✒️",
+      "title_templates": [
+        "《{district}手記：關於{motif}與日常》",
+        "《在{venue}與{estate_short}之間》",
+        "《慢步維港：{motif}的香港溫度》"
+      ]
+    },
+    {
+      "id": "cantopop_lyrics",
+      "name": "粵語獨立歌詞與創作手記",
+      "talent_key": "music",
+      "icon": "🎵",
+      "title_templates": [
+        "《{district}夜風（{motif}）》",
+        "《過海渡輪上寫給{district}的歌》",
+        "《{estate_short}霓虹下：{motif}》"
+      ]
+    },
+    {
+      "id": "hk_film_script",
+      "name": "港產電影分場劇本",
+      "talent_key": "communication",
+      "icon": "🎬",
+      "title_templates": [
+        "《{district}二十四小時：{motif}》",
+        "《過海之前（{venue}分場稿）》",
+        "《{motif}——港九街頭群像劇本》"
+      ]
+    },
+    {
+      "id": "hk_visual_zine",
+      "name": "香港城市視覺繪本與攝影誌",
+      "talent_key": "art",
+      "icon": "🎨",
+      "title_templates": [
+        "《{district}光影誌：{motif}》",
+        "《在{venue}速寫維港兩岸》",
+        "《鐵閘、電車與{estate_short}》"
+      ]
+    },
+    {
+      "id": "hk_column",
+      "name": "香港社會觀察紀實專欄",
+      "talent_key": "research",
+      "icon": "🗞️",
+      "title_templates": [
+        "《{district}現場觀察：{motif}背後的香港》",
+        "《從{estate_short}看 2026 香港日常》",
+        "《城市脈搏：{motif}深度紀實》"
+      ]
+    }
+  ],
+  "reader_reactions": [
+    "讀到寫{district}嗰段好有共鳴，真係似足我每日返工放工見到嘅香港！",
+    "估唔到同城街坊{author}寫得咁細膩，睇完好想去{venue}行返轉。",
+    "入面講到住屋同街頭人情味好真實，呢啲先係屬於香港人嘅自然作品。",
+    "我喺茶餐廳飲住凍檸茶一口氣睇晒，已經轉發去市民群組推薦！",
+    "由真實經歷寫出嚟嘅文字特別有溫度，期待{author}下一篇新作！"
+  ]
+}

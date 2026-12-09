@@ -1,0 +1,8 @@
+{
+  "id": "hk_finance",
+  "name": "香港八達通、樂悠咭與恒生指數 DLC (Octopus & HKEX)",
+  "version": "0.1.0",
+  "description": "2026 香港法定最低工資 HK$43.1、每名市民專屬八達通（60歲+自動享樂悠咭$2優惠）、茶餐廳消費與港交所恒生指數（實施打風不停市）。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life", "economy_basic"]
+}

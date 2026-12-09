@@ -1,0 +1,143 @@
+{
+  "landmarks": [
+    {
+      "id": "lm_hkcl",
+      "name": "香港中央圖書館",
+      "category": "literature",
+      "location_id": "victoria_park",
+      "node_id": "vp",
+      "lng": 114.1897,
+      "lat": 22.2798,
+      "experience": "在銅鑼灣中央圖書館翻閱香港舊報微縮膠卷與本地文學誌，窗外正是維多利亞公園樹影。",
+      "inspiration_gain": 16
+    },
+    {
+      "id": "lm_mplus",
+      "name": "西九文化區 M+ 博物館",
+      "category": "art",
+      "location_id": "west_kowloon",
+      "node_id": "wk",
+      "lng": 114.1592,
+      "lat": 22.3009,
+      "experience": "在西九 M+ 巨型清水混凝土展廳看香港視覺文化與霓虹招牌檔案展，走出海濱長廊吹著維港晚風。",
+      "inspiration_gain": 18
+    },
+    {
+      "id": "lm_hkpm",
+      "name": "香港故宮文化博物館",
+      "category": "heritage",
+      "location_id": "west_kowloon",
+      "node_id": "wk",
+      "lng": 114.1553,
+      "lat": 22.3016,
+      "experience": "在西九香港故宮觀景台遠望港島天際線，感受古典文物與現代維港並置的張力。",
+      "inspiration_gain": 15
+    },
+    {
+      "id": "lm_taikwun",
+      "name": "中環大館 Tai Kwun",
+      "category": "heritage",
+      "location_id": "central",
+      "node_id": "cen",
+      "lng": 114.1541,
+      "lat": 22.2814,
+      "experience": "走進中環百年紅磚建築群大館中庭，在舊監獄石牆與現代劇場光影之間駐足沉思。",
+      "inspiration_gain": 16
+    },
+    {
+      "id": "lm_pmq",
+      "name": "PMQ 元創方",
+      "category": "design",
+      "location_id": "central",
+      "node_id": "mid",
+      "lng": 114.1518,
+      "lat": 22.2835,
+      "experience": "在中環鴨巴甸街 PMQ 元創方逛獨立設計師與手作工作室，和本地插畫家聊起創作甘苦。",
+      "inspiration_gain": 15
+    },
+    {
+      "id": "lm_hkac",
+      "name": "灣仔香港藝術中心 / 會展書展",
+      "category": "literature",
+      "location_id": "wanchai",
+      "node_id": "wc_n",
+      "lng": 114.1704,
+      "lat": 22.2804,
+      "experience": "在灣仔港灣道香港藝術中心欣賞獨立短片放映，順路漫步到會展海旁翻看新書單。",
+      "inspiration_gain": 17
+    },
+    {
+      "id": "lm_bc",
+      "name": "油麻地百老匯電影中心",
+      "category": "cinema",
+      "location_id": "mong_kok",
+      "node_id": "ymt",
+      "lng": 114.1684,
+      "lat": 22.3106,
+      "experience": "在油麻地百老匯電影中心看完一場港產獨立電影，走出戲院在 Kubrick 書店點了一杯手沖咖啡。",
+      "inspiration_gain": 19
+    },
+    {
+      "id": "lm_mk_bookstore",
+      "name": "旺角西洋菜街二樓書店",
+      "category": "literature",
+      "location_id": "mong_kok",
+      "node_id": "mk",
+      "lng": 114.1701,
+      "lat": 22.3182,
+      "experience": "沿窄樓梯登上旺角唐樓二樓書店打書釘，樓下西洋菜街喧囂人聲與店內書頁氣息形成鮮明對比。",
+      "inspiration_gain": 18
+    }
+  ],
+  "city_moments": [
+    {
+      "id": "mom_yumcha",
+      "phase": "morning",
+      "title": "茶樓晨早一盅兩件",
+      "location_id": "kennedy_town",
+      "memory": "清晨在堅尼地城舊式茶樓飲普洱、食蝦餃燒賣，鄰檯阿伯一邊睇報紙一邊討論賽馬與民生。"
+    },
+    {
+      "id": "mom_two_dish",
+      "phase": "lunch",
+      "title": "午市 HK$38 兩餸飯長龍",
+      "location_id": "central",
+      "memory": "午飯時間與中環和灣仔打工仔一齊排隊買 HK$38 兩餸飯，揀了咕嚕肉配西蘭花炒牛肉，經濟又飽肚。"
+    },
+    {
+      "id": "mom_teatime",
+      "phase": "afternoon",
+      "title": "三點三茶記下午茶",
+      "location_id": "wanchai",
+      "memory": "三點三準時走進灣仔老字號茶餐廳，阿姐光速端上厚多士西多士配少甜凍檸茶，整個人重新充電。"
+    },
+    {
+      "id": "mom_sunset_ferry",
+      "phase": "evening",
+      "title": "維港日落天星小輪",
+      "location_id": "tsim_sha_tsui",
+      "memory": "傍晚乘天星小輪由中環過尖沙咀，夕陽映在綠色船身與維港海面，海風吹散一整天的疲倦。"
+    },
+    {
+      "id": "mom_symphony",
+      "phase": "symphony",
+      "title": "✨ 20:00 幻彩詠香江亮燈",
+      "location_id": "tsim_sha_tsui",
+      "memory": "晚上八點正站在尖沙咀海濱長廊，維港兩岸大廈雷射光束隨音樂起舞，身旁遊客與本地情侶同聲歡呼。"
+    },
+    {
+      "id": "mom_night_busking",
+      "phase": "night",
+      "title": "西九海濱與廟街夜繽紛",
+      "location_id": "west_kowloon",
+      "memory": "入夜後在西九海濱草地聽獨立樂隊 Busking 唱廣東歌，海風裡夾雜著吉他的溫柔回音。"
+    },
+    {
+      "id": "mom_temple_st",
+      "phase": "night",
+      "title": "廟街煲仔飯宵夜",
+      "location_id": "mong_kok",
+      "memory": "深夜在油麻地廟街大牌檔食炭燒臘味煲仔飯，鍋巴焦香配冰凍啤酒，聽到鄰檯談起香港往事。"
+    }
+  ]
+}

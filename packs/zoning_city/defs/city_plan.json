@@ -1,0 +1,13 @@
+{
+  "initial_treasury_ac": 500000,
+  "road_cost_per_segment": 8000,
+  "zone_cost_per_plot": 5000,
+  "tax_rate_percent": 9,
+  "initial_roads": [],
+  "initial_zones": [
+    {"id": "ZN-001", "kind": "residential", "name": "堅尼地城高密度住宅區", "lng": 114.1285, "lat": 22.2823, "radius_m": 320, "level": 1},
+    {"id": "ZN-002", "kind": "commercial", "name": "中環核心商業區", "lng": 114.1578, "lat": 22.2819, "radius_m": 380, "level": 2},
+    {"id": "ZN-003", "kind": "industrial_tech", "name": "鰂魚涌科技園", "lng": 114.2102, "lat": 22.2880, "radius_m": 350, "level": 1},
+    {"id": "ZN-004", "kind": "park", "name": "維多利亞公園綠地", "lng": 114.1917, "lat": 22.2824, "radius_m": 300, "level": 1}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "hk_government",
+  "name": "香港公共治理與民生政策 (HK Gov & Welfare)",
+  "version": "0.1.0",
+  "description": "醫管局公立醫院急症室輪候時間、打工仔強積金 MPF 供款、公共交通費用補貼計劃，以及可即時切換的香港現實政策（消費券、簡樸房津貼、藝發局資助、夜繽紛）。",
+  "enabled_by_default": true,
+  "depends_on": ["core_life"]
+}

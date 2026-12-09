@@ -1,0 +1,17 @@
+{
+  "fleet": [
+    {"id": "NT-G1", "taxi_type": "green", "label": "新界的士 NT-G1 (HK$25.5起)", "service_area": ["mk", "ymt", "jor", "wk"], "fare_base_ac": 255, "online_hail": false},
+    {"id": "NT-G2", "taxi_type": "green", "label": "新界的士 NT-G2 (HK$25.5起)", "service_area": ["fh", "np", "qb", "vp"], "fare_base_ac": 255, "online_hail": false},
+    {"id": "NT-G3", "taxi_type": "green", "label": "新界的士 NT-G3 (HK$25.5起)", "service_area": ["kt", "hku", "syp"], "fare_base_ac": 255, "online_hail": false},
+    {"id": "URB-R1", "taxi_type": "red", "label": "市區紅的 R-1 (HK$29起·全地圖)", "service_area": "all", "fare_base_ac": 290, "online_hail": false},
+    {"id": "URB-R2", "taxi_type": "red", "label": "市區紅的 R-2 (HK$29起·全地圖)", "service_area": "all", "fare_base_ac": 290, "online_hail": false},
+    {"id": "URB-R3", "taxi_type": "red", "label": "市區紅的 R-3 (HK$29起·全地圖)", "service_area": "all", "fare_base_ac": 290, "online_hail": false},
+    {"id": "URB-R4", "taxi_type": "red", "label": "市區紅的 R-4 (HK$29起·全地圖)", "service_area": "all", "fare_base_ac": 290, "online_hail": false},
+    {"id": "URB-R5", "taxi_type": "red", "label": "市區紅的 R-5 (HK$29起·全地圖)", "service_area": "all", "fare_base_ac": 290, "online_hail": false},
+    {"id": "BLK-B1", "taxi_type": "black", "label": "網約黑的 B-1 (路邊+App)", "service_area": "all", "fare_base_ac": 380, "online_hail": true},
+    {"id": "BLK-B2", "taxi_type": "black", "label": "網約黑的 B-2 (路邊+App)", "service_area": "all", "fare_base_ac": 380, "online_hail": true},
+    {"id": "BLK-B3", "taxi_type": "black", "label": "網約黑的 B-3 (路邊+App)", "service_area": "all", "fare_base_ac": 380, "online_hail": true},
+    {"id": "BLK-B4", "taxi_type": "black", "label": "網約黑的 B-4 (路邊+App)", "service_area": "all", "fare_base_ac": 380, "online_hail": true},
+    {"id": "BLK-B5", "taxi_type": "black", "label": "網約黑的 B-5 (路邊+App)", "service_area": "all", "fare_base_ac": 380, "online_hail": true}
+  ]
+}
